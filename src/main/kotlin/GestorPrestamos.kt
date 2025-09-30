@@ -1,9 +1,7 @@
 package org.example
 import kotlinx.coroutines.*
 
-
-// IL1.2 - Inicialización del catálogo de libros con una lista inmutable
-// IL1.3 - List para almacenar los objetos creados a partir de las clases de los Libros estimado juan azocar.
+// List para almacenar los objetos creados a partir de las clases de los Libros estimado juan azocar.
 val catalogo = listOf(
     LibroFisico("Estructuras de Datos", "Goodrich", 12990.0, 7, false),
     LibroFisico("Diccionario Enciclopédico", "Varios", 15990.0, 0, true),
